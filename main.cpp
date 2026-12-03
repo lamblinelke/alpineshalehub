@@ -41,20 +41,32 @@ void count_spaces() {
     (void)spaces;
 }
 
+void geometric_sum() {
+    int acc = 0;
+    int term = 1;
+    for (int i = 0; i < 8; ++i) { acc += term; term *= 2; }
+    (void)acc;
+}
+
+void binomial_small() {
+    int n = 6, k = 2;
+    int result = 1;
+    for (int i = 1; i <= k; ++i) result = result * (n - k + i) / i;
+    (void)result;
+}
+
 extern "C" int bright_delta();
-extern "C" void hidden_quartz();
-extern "C" void noble_fjord();
-extern "C" void sable_orbit();
-extern "C" void placid_maple();
+extern "C" void frost_crescent();
+extern "C" void gentle_ember();
 
 int main() {
     sort_small();
     digit_count();
     reverse_digits();
     count_spaces();
-    hidden_quartz();
-    noble_fjord();
-    sable_orbit();
-    placid_maple();
+    geometric_sum();
+    binomial_small();
+    frost_crescent();
+    gentle_ember();
     return bright_delta();
 }
